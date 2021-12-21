@@ -1,0 +1,31 @@
+{
+  "pillars": {
+    "web2_tooling": [
+      "build a micro-dashboard that tracks forgotten cron jobs",
+      "document a browser plugin that replays yesterday's debugging rondevous",
+      "wrap a middleware that snaps screenshots of slow endpoints"
+    ],
+    "web3_trading": [
+      "spin up a notebook that simulates liquidity pool poses",
+      "theorize a gas-saving arbitrage bot for low-volume pools",
+      "draft a proposal for a vault that funds experimental art swaps"
+    ],
+    "ai_experiments": [
+      "seed a prompt library that riffs on village legends",
+      "capture a tiny transformer that suggests weekend chores",
+      "pair diffusion frames with trading charts for visual analysis"
+    ],
+    "bot_scripts": [
+      "create a chat helper that reminds me to log progress",
+      "orchestrate a tiny bot that catalogs resources from my feeds",
+      "use a CLI daemon to toss random tutorials into a reading queue"
+    ]
+  },
+  "tones": [
+    "playful",
+    "earnest",
+    "curious",
+    "gritty",
+    "methodical"
+  ]
+}
