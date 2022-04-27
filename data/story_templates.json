@@ -1,0 +1,19 @@
+{
+  "templates": [
+    {
+      "title": "Midnight Fixer",
+      "description": "Build a bot script that runs through forgotten CI logs and flags odd timings.",
+      "focus": "bot_scripts"
+    },
+    {
+      "title": "Liquidity Whisper",
+      "description": "Sketch a Web3 trading idea that syncs diffused art with pool health markers.",
+      "focus": "web3_trading"
+    },
+    {
+      "title": "Retro Toolset",
+      "description": "Make a Web2 dashboard that answers the question: what dev task deserves more coffee?",
+      "focus": "web2_tooling"
+    }
+  ]
+}
